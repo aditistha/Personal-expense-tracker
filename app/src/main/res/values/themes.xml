@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. --><style name="DialogThemeLight" parent="ThemeOverlay.Material3.Dialog.Alert">
+    <item name="colorPrimary">@color/blue_500</item>
+    <item name="android:windowBackground">@color/white</item>
+</style>
+    <style name="Base.Theme.PersonalExpenseTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="drawerArrowStyle">@style/DrawerIconStyle</item>
+    </style>
+<style name="DrawerIconStyle" parent="Widget.AppCompat.DrawerArrowToggle">
+    <item name="color">@color/white</item>
+</style>
+    <style name="addIconStyle" parent="Widget.AppCompat.DrawerArrowToggle">
+        <item name="color">@color/white</item>
+    </style>
+
+
+    <style name="Theme.PersonalExpenseTracker" parent="Base.Theme.PersonalExpenseTracker" />
+</resources>

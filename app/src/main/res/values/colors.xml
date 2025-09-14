@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#EFEDED</color>
+    <color name="blue">#7BC8C8</color>
+    <color name="yellow">#C8A23C</color>
+    <color name="dark_blue">#0F1A3A</color>
+    <color name="light_blue">#4A90E2</color>
+    <color name="nav_icon_inactive">#B3FFFFFF</color>
+    <color name="toolbar_color">#88A3C5</color>
+    <color name="navbar_header">#3182BD</color>
+    <color name="card_green">#5A6771</color>
+    <color name="card_blue">#5A6771</color>
+    <color name="gray">#757575</color>
+    <color name="red">#F44336</color>
+
+
+    <!-- Blue theme colors -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_blue_dark">#1976D2</color>
+    <color name="primary_blue_light">#BBDEFB</color>
+    <color name="accent_blue">#03A9F4</color>
+
+    <!-- Light theme colors -->
+    <color name="light_background">#FAFAFA</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_text_primary">#DE000000</color>
+    <color name="light_text_secondary">#8A000000</color>
+    <color name="light_divider">#1F000000</color>
+
+    <!-- Dark theme colors -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_text_primary">#FFFFFFFF</color>
+    <color name="dark_text_secondary">#B3FFFFFF</color>
+    <color name="dark_divider">#1FFFFFFF</color>
+
+    <!-- Card colors -->
+    <color name="card_light">#FFFFFF</color>
+    <color name="card_dark">#252525</color>
+
+
+    <!-- Brand colors -->
+    <color name="purple_200">#86CFFC</color>
+    <color name="purple_500">#007BEE</color>
+    <color name="purple_700">#7863A9</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+
+
+    <!-- Blue color palette -->
+    <color name="blue_300">#64B5F6</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="blue_700">#1976D2</color>
+
+
+
+</resources>

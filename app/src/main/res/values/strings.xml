@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Personal Expense Tracker</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation</string>
+    <string name="welcome_message">Welcome, %s!</string>
+    <string name="welcome_generic">Welcome</string>
+    <string name="amount_format">$%d</string>
+</resources>
